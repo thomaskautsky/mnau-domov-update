@@ -1,0 +1,45 @@
+{
+ "v": 2,
+ "gameCode": 22,
+ "gameName": "5.0.6",
+ "notes": "Hra jde hrát i v prohlížeči na iPhonu",
+ "files": [
+  {
+   "name": "index.html",
+   "sha": "252e2c0e7a33b163b456ee8f6d5b01dd8d4513bda2f83a6c6dadfa9638b5626f",
+   "size": 1315193,
+   "gz": "game/index-22.html.gz",
+   "gzSize": 483273
+  },
+  {
+   "name": "mnau-cat-08ceeb19e412.js",
+   "sha": "08ceeb19e412082f5cff8960ce69074f67bb2ea7276d5509c86aa004b326e49b",
+   "size": 3946998,
+   "gz": "game/mnau-cat-08ceeb19e412.js.gz",
+   "gzSize": 3014543
+  },
+  {
+   "name": "mnau-lib-b3f294421c7f.js",
+   "sha": "b3f294421c7f4f2f2ee84ba7c9e4f24ffe7d6371d9e82074e1e777ba37d0a7cb",
+   "size": 603512,
+   "gz": "game/mnau-lib-b3f294421c7f.js.gz",
+   "gzSize": 149422
+  },
+  {
+   "name": "mnau-media-5df9df7f5dfb.js",
+   "sha": "5df9df7f5dfb5c2a293d8422ae9282b117384eae219bb1d130a356a7bad80879",
+   "size": 11002716,
+   "gz": "game/mnau-media-5df9df7f5dfb.js.gz",
+   "gzSize": 7848433
+  }
+ ],
+ "filesSig": "MEQCIBRr92PgvW+JcTyOsm+txqIIDvFU16KdQGtzyHUS14UaAiAbX1158wtB5lj9ltGQkJJ8k+xeO7xuQ8z4MaKdw9OFlQ==",
+ "minApk2": 8,
+ "minApk": 1000000,
+ "apkCode": 9,
+ "apkName": "4.9.6",
+ "apkFile": "apk/MnauDomov.apk",
+ "apkSha256": "20ef7425985cb5778be9f381380412cafcd1471eec9ef63178e03a6a5993d293",
+ "apkSig": "MEYCIQDTZoX06PyfesfqPsWVZ/keIEG2HmEOup3DtxotpNcmgAIhALUn9eNmb0a+46Z0O912ixRLSfHGl1R7yDN/gC5wYYpa",
+ "apkSize": 12166313
+}
